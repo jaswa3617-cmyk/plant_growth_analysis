@@ -1,0 +1,2 @@
+disease =1000
+plant based=15000
